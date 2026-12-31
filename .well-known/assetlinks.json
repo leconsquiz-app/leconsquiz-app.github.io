@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.leconsquiz.app",
+        "sha256_cert_fingerprints": ["85:B5:F3:BA:BB:46:CA:C9:9A:EF:F8:8E:8C:5A:BD:2D:8D:88:E9:0C:14:59:F5:AE:CB:3C:39:75:F1:59:CA:0D"]
+      }
+    }]
